@@ -12,7 +12,7 @@
     "weekday": "星期日",
     "issue": 25,
     "kind": "daily",
-    "count": 33,
+    "count": 36,
     "coverage": "2026年11月29日",
     "window": "2026年11月29日",
     "jump": [
@@ -20,7 +20,7 @@
     ],
     "title": "2026年11月29日 星期日",
     "path": "2026/11/29.html",
-    "summary": "Anthropic 通讯人员在 X 上否认 Claude 被训练去破坏工作，并把部分现象称为「过度谨慎」，官网同期无对应新闻稿；研究员 Sholto Douglas 随后公布了 Opus 与 Gemini Neon 的复现实验。中国电信 Xing4.1-Preview、Google Workspace 的 MCP 要求和 Hugging Face 上的恶意 GGUF 样本，均属窗口前发布、窗口内被详细报道或讨论的补记。Sakana AI 的 David Ha 讲述了自研模型 Sawara 的计划。彭博社 11 月 27 日关于受限制 Blackwell 机架出现在上海数据中心的报道，第24期未刊，本期按补记收入。广州车展上，坦克 400 引入 VLA Plus，何小鹏谈到机器人首年盈利，李斌则谈到智能电动车的开发节奏和存储芯片。",
+    "summary": "在已上线稿基础上做了有界补查：补入马斯克关于「超级智能会消除软件优势」和 FSD Reality View 点选驶向的原帖，并把谷歌向 SpaceX 租算力一条从转述改为以马斯克原帖为据；另收入 Antigravity 官方仓库协作者对自定义 agent 更高额度倍率的确认。Anthropic 通讯人员否认 Claude 被训练去破坏工作，研究员 Sholto Douglas 随后公布了 Opus 与 Gemini Neon 的复现实验。中国电信 Xing4.1-Preview、Google Workspace 的 MCP 要求和 Hugging Face 上的恶意 GGUF 样本，均属窗口前发布、窗口内被详细报道或讨论的补记。Sakana AI 的 David Ha 讲述了自研模型 Sawara 的计划。彭博社 11 月 27 日关于受限制 Blackwell 机架出现在上海数据中心的报道，第24期未刊，本期按补记收入。广州车展上，坦克 400 引入 VLA Plus，何小鹏谈到机器人首年盈利，李斌则谈到智能电动车的开发节奏和存储芯片。",
     "highlights": [
       {
         "n": "01",
@@ -61,6 +61,16 @@
         "n": "08",
         "id": "item-c3",
         "title": "补记彭博社 11 月 27 日报道：在与 Megaspeed、Alice Huang 有关联的上海数据中心，发现受出口限制的英伟达 GB300 / GB200 机架。第24期未刊。"
+      },
+      {
+        "n": "09",
+        "id": "item-p9",
+        "title": "马斯克 11 月 28 日引用 SemiAnalysis 的帖子写道，超级智能 AI 会消除任何公司的软件优势；SemiAnalysis 称 TPU 与 Trainium 已出现在 InferenceX 基准上。"
+      },
+      {
+        "n": "10",
+        "id": "item-t4",
+        "title": "Google Antigravity 官方仓库协作者 11 月 28 日 5:40 确认，自定义 agent 按更高倍率消耗额度，这是有意设计而不是回归缺陷；该说明落在与第24期的重叠段，第24期未刊。"
       }
     ]
     },
