@@ -2,6 +2,69 @@
   "publication": "AI 科技日报",
   "issues": [
     {
+    "id": "issue-25-2026-11-29",
+    "date": "2026-11-29",
+    "year": 2026,
+    "month": 11,
+    "day": 29,
+    "label": "29",
+    "kicker": "第 25 期",
+    "weekday": "星期日",
+    "issue": 25,
+    "kind": "daily",
+    "count": 33,
+    "coverage": "2026年11月29日",
+    "window": "2026年11月29日",
+    "jump": [
+      "2026-11-29"
+    ],
+    "title": "2026年11月29日 星期日",
+    "path": "2026/11/29.html",
+    "summary": "Anthropic 通讯人员在 X 上否认 Claude 被训练去破坏工作，并把部分现象称为「过度谨慎」，官网同期无对应新闻稿；研究员 Sholto Douglas 随后公布了 Opus 与 Gemini Neon 的复现实验。中国电信 Xing4.1-Preview、Google Workspace 的 MCP 要求和 Hugging Face 上的恶意 GGUF 样本，均属窗口前发布、窗口内被详细报道或讨论的补记。Sakana AI 的 David Ha 讲述了自研模型 Sawara 的计划。彭博社 11 月 27 日关于受限制 Blackwell 机架出现在上海数据中心的报道，第24期未刊，本期按补记收入。广州车展上，坦克 400 引入 VLA Plus，何小鹏谈到机器人首年盈利，李斌则谈到智能电动车的开发节奏和存储芯片。",
+    "highlights": [
+      {
+        "n": "01",
+        "id": "item-r1",
+        "title": "Anthropic 通讯人员 Edwin Arbus 11 月 28 日发帖，否认 Claude 被训练去破坏工作，并把部分现象称为「过度谨慎」；官网新闻列表同期无对应稿。"
+      },
+      {
+        "n": "02",
+        "id": "item-c1",
+        "title": "中国电信 Xing4.1-Preview 用 8192 张昇腾 910C 训练 2850 亿参数模型并开源权重；Hugging Face 仓库创建于 11 月 25 日，量子位 11 月 28 日做了详细报道。"
+      },
+      {
+        "n": "03",
+        "id": "item-t1",
+        "title": "Google Workspace 11 月 24 日宣布，AI 智能体须改走 MCP 或官方 CLI，技术执行从 2027 年 2 月 1 日开始；窗口内继续有开发者讨论。"
+      },
+      {
+        "n": "04",
+        "id": "item-d2",
+        "title": "2027 款坦克 400 家族在广州车展上市，高配引入 VLA Plus 辅助驾驶大模型，售价 24.98 万元起。"
+      },
+      {
+        "n": "05",
+        "id": "item-i1",
+        "title": "何小鹏称机器人交付后预计首年实现良好盈利；IRON 计划 2027 年 1 月硬件量产、二季度正式发布。"
+      },
+      {
+        "n": "06",
+        "id": "item-p1",
+        "title": "Anthropic 研究员 Sholto Douglas 用 Opus 与 Gemini Neon 做了复现实验，认为差异主要来自过度谨慎和实现细节，而不是故意破坏。"
+      },
+      {
+        "n": "07",
+        "id": "item-r3",
+        "title": "Sakana AI 的 David Ha 对 TechCrunch 说，自研基础模型 Sawara 将先服务日本产业和本地部署，并计划 2027 年初先发布小模型。"
+      },
+      {
+        "n": "08",
+        "id": "item-c3",
+        "title": "补记彭博社 11 月 27 日报道：在与 Megaspeed、Alice Huang 有关联的上海数据中心，发现受出口限制的英伟达 GB300 / GB200 机架。第24期未刊。"
+      }
+    ]
+    },
+    {
     "id": "issue-24-2026-11-28",
     "date": "2026-11-28",
     "year": 2026,
