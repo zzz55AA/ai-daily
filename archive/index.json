@@ -2,6 +2,79 @@
   "publication": "AI 科技日报",
   "issues": [
     {
+    "id": "issue-29-2026-12-03",
+    "date": "2026-12-03",
+    "year": 2026,
+    "month": 12,
+    "day": 3,
+    "label": "3",
+    "kicker": "第 29 期",
+    "weekday": "星期四",
+    "issue": 29,
+    "kind": "daily",
+    "count": 29,
+    "coverage": "2026年12月3日",
+    "window": "2026年12月3日",
+    "jump": [
+      "2026-12-03"
+    ],
+    "title": "2026年12月3日 星期四",
+    "path": "2026/12/03.html",
+    "summary": "第29期关注 Google 发布 Gemini 4 Live 与 Live Translate，官方称首包音频时间降至 0.39 秒；OpenAI 与 Salesforce 推出 ChatGPTforce，并把 dots 扩至全球 Plus 和欧洲等地；AWS AI Factories 支持在客户数据中心运行 OpenAI 与 Claude 模型。Anthropic 发表用智能体发现逻辑漏洞的研究，艾伦研究所发布开源视觉网页智能体 MolmoWeb 2，Jeff Dean 的 Discovery Loop 完成 12 亿美元种子轮。另有 AMD 与 HPE 扩大机架级合作，以及 iPhone Duo 维修零件短缺的报道。",
+    "highlights": [
+      {
+        "n": "01",
+        "id": "item-r1",
+        "title": "Google 发布 Gemini 4 Live 与 Live Translate，官方称首包音频时间降至 0.39 秒，起始翻译等待降到 2 秒以内。"
+      },
+      {
+        "n": "02",
+        "id": "item-t1",
+        "title": "OpenAI 与 Salesforce 推出 ChatGPTforce，把销售和营运流程接入 ChatGPT 与 dots，并向 Salesforce 员工提供 ChatGPT Enterprise 和 Codex。"
+      },
+      {
+        "n": "03",
+        "id": "item-t2",
+        "title": "ChatGPT 的 dots 向全球 Plus 及欧盟、英国等地区开放，并推出新的移动端界面。"
+      },
+      {
+        "n": "04",
+        "id": "item-t3",
+        "title": "AWS AI Factories 支持在客户自有数据中心运行 OpenAI 与 Claude 模型；Anthropic 同时推出面向 Bedrock 的 Managed Agents 预览。"
+      },
+      {
+        "n": "05",
+        "id": "item-r2",
+        "title": "Anthropic 测试用智能体做代码审查：无提示的 Claude Code 复现 21 个历史逻辑漏洞中的 11 个，同一设定下更复杂的模糊测试和符号执行方法为 0。"
+      },
+      {
+        "n": "06",
+        "id": "item-i1",
+        "title": "Jeff Dean 宣布 Discovery Loop 完成 12 亿美元种子轮，由 Radical Ventures 与 Khosla Ventures 领投，目标是自动完成科学实验循环。"
+      },
+      {
+        "n": "07",
+        "id": "item-r5",
+        "title": "艾伦研究所发布开源视觉网页智能体 MolmoWeb 2：官方称 27B 模型在 Odysseys 完美完成率为 46.0%，有害请求拒绝率为 95.5%。"
+      },
+      {
+        "n": "08",
+        "id": "item-r4",
+        "title": "OpenAI 经济研究：企业用户对前沿推理模型的请求量七个月增至三倍；19 个部门里能力提升与使用份额增长的相关系数为 0.34。"
+      },
+      {
+        "n": "09",
+        "id": "item-d1",
+        "title": "Gurman：iPhone Duo 维修屏和零件短缺，苹果已再次允许在零件不足时用整机置换。"
+      },
+      {
+        "n": "10",
+        "id": "item-c1",
+        "title": "AMD 与 HPE 扩大机架级 AI 合作：HPE 将出货 Helios，并开发面向智能体工作负载的 Helion 机架。"
+      }
+    ]
+    },
+    {
     "id": "issue-28-2026-12-02",
     "date": "2026-12-02",
     "year": 2026,
