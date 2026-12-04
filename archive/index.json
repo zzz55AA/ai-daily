@@ -2,6 +2,69 @@
   "publication": "AI 科技日报",
   "issues": [
     {
+    "id": "issue-30-2026-12-04",
+    "date": "2026-12-04",
+    "year": 2026,
+    "month": 12,
+    "day": 4,
+    "label": "4",
+    "kicker": "第 30 期",
+    "weekday": "星期五",
+    "issue": 30,
+    "kind": "daily",
+    "count": 38,
+    "coverage": "2026年12月4日",
+    "window": "2026年12月4日",
+    "jump": [
+      "2026-12-04"
+    ],
+    "title": "2026年12月4日 星期五",
+    "path": "2026/12/04.html",
+    "summary": "第30期关注 OpenAI 发表对齐测量方法综述，以及八家公司联名支持加速迁移后量子密码（Anthropic 稿将 Meta 也列入）、Cloudflare 将全面过渡提前至 2027 年。Google 发布医疗开源模型 MedGemma 2，并让 Gemini API 支持在对话中途更新系统指令。MiniMax 发布总参数约 2.74 万亿的旗舰模型 M4，Mistral 发布物理基础模型 Crashtral。Meta 推出 299 美元的 Muse Charm；Claude 登陆 Apple Watch；OpenAI 与 SpaceX 达成协议，模型继续留在 Grok Build（原 Cursor）。另外还有黄仁勋国会听证会，以及 Cognition 高额融资的报道。",
+    "highlights": [
+      {
+        "n": "01",
+        "id": "item-r1",
+        "title": "OpenAI 发表《How we measure alignment》，介绍静态评测、生产监测和对抗审计三类对齐测量方法。"
+      },
+      {
+        "n": "02",
+        "id": "item-r2",
+        "title": "八家公司联名支持加速迁移后量子密码；Cloudflare 将全面过渡提前至 2027 年。媒体称 RSA-2048 并未被攻破。"
+      },
+      {
+        "n": "03",
+        "id": "item-r3",
+        "title": "Google 发布面向医疗的开源模型 MedGemma 2，提供 26B MoE 和面向端侧的 E4B 两个规格。"
+      },
+      {
+        "n": "04",
+        "id": "item-r5",
+        "title": "MiniMax 发布旗舰多模态模型 M4，总参数约 2.74 万亿，每 token 激活约 660 亿参数。"
+      },
+      {
+        "n": "05",
+        "id": "item-d1",
+        "title": "Meta 推出 299 美元的 Muse Charm，这是第一款专门为 Muse 智能体打造的实体设备。"
+      },
+      {
+        "n": "06",
+        "id": "item-t1",
+        "title": "Gemini API 支持在对话中途更新系统指令和工具，并可保留提示缓存。"
+      },
+      {
+        "n": "07",
+        "id": "item-t4",
+        "title": "OpenAI 与 SpaceX 达成新协议，模型将继续留在 Grok Build（原 Cursor）中。"
+      },
+      {
+        "n": "08",
+        "id": "item-i1",
+        "title": "黄仁勋出席美国国会听证会，回答对华芯片销售、出口合规和供应链问题。"
+      }
+    ]
+    },
+    {
     "id": "issue-29-2026-12-03",
     "date": "2026-12-03",
     "year": 2026,
