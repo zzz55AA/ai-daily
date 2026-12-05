@@ -2,6 +2,84 @@
   "publication": "AI 科技日报",
   "issues": [
     {
+    "id": "issue-31-2026-12-05",
+    "date": "2026-12-05",
+    "year": 2026,
+    "month": 12,
+    "day": 5,
+    "label": "5",
+    "kicker": "第 31 期",
+    "weekday": "星期六",
+    "issue": 31,
+    "kind": "daily",
+    "count": 29,
+    "coverage": "2026年12月5日",
+    "window": "2026年12月5日",
+    "jump": [
+      "2026-12-05"
+    ],
+    "title": "2026年12月5日 星期六",
+    "path": "2026/12/05.html",
+    "summary": "第31期关注通义开源 Qwen4-35B-A3B，以及 Anthropic 首席科学家 Jared Kaplan 公开预训练损失曲线、讨论如何衡量并约束前沿模型节奏。Google 发布 Android 18 首个 Beta，并介绍 commitment tuning；台积电亚利桑那第五座晶圆厂动土，并首度公开南方厂区。媒体报道英伟达可能推迟提交第三财季 10-Q 且股价大跌，公司尚未公开确认原因。另外还有 Baseten 的 30 亿美元 G 轮、Brockman 关于「时间折现收入」的内部备忘录报道，以及欧盟 WhatsApp 向第三方开放群聊、扣子升级为 TRAE 轻量版等。",
+    "highlights": [
+      {
+        "n": "01",
+        "id": "item-r1",
+        "title": "阿里通义开源 Qwen4-35B-A3B：原生多模态 MoE，官方称激活约 30 亿参数、支持百万上下文。"
+      },
+      {
+        "n": "02",
+        "id": "item-r2",
+        "title": "Anthropic 首席科学家 Jared Kaplan 公开预训练损失曲线，讨论用 loss 约束前沿模型节奏的利弊。"
+      },
+      {
+        "n": "03",
+        "id": "item-r3",
+        "title": "Google 提出 commitment tuning：在强化学习与似然目标之间插值，无需标注推理轨迹。"
+      },
+      {
+        "n": "04",
+        "id": "item-c1",
+        "title": "台积电亚利桑那第五座晶圆厂动土，并首度公开南方厂区。"
+      },
+      {
+        "n": "05",
+        "id": "item-d1",
+        "title": "Google 发布 Android 18 首个 Beta：应用目标 API 为 38，计划明年 2 月达到平台稳定。"
+      },
+      {
+        "n": "06",
+        "id": "item-d2",
+        "title": "Meta：欧盟 WhatsApp 开始向第三方聊天应用开放群聊。"
+      },
+      {
+        "n": "07",
+        "id": "item-t1",
+        "title": "字节宣布「扣子」将于 12 月 11 日升级为 TRAE 轻量版，纳入 TRAE 产品与生态。"
+      },
+      {
+        "n": "08",
+        "id": "item-p8",
+        "title": "马斯克称听证会是「假听证、政客要金句」，并说人工智能带来的密码学风险不会立刻危及银行账户或加密货币。"
+      },
+      {
+        "n": "09",
+        "id": "item-v2",
+        "title": "Fireship 介绍亚马逊开源权重编程模型 Ergo，片长约 6 分钟。"
+      },
+      {
+        "n": "10",
+        "id": "item-i1",
+        "title": "媒体：英伟达可能推迟提交第三财季 10-Q，美股当日跌幅超过 9%。"
+      },
+      {
+        "n": "11",
+        "id": "item-i2",
+        "title": "Baseten 完成 30 亿美元 G 轮：两档估值分别为 260 亿与 300 亿美元。"
+      }
+    ]
+    },
+  {
     "id": "issue-30-2026-12-04",
     "date": "2026-12-04",
     "year": 2026,
