@@ -2,6 +2,64 @@
   "publication": "AI 科技日报",
   "issues": [
     {
+    "id": "issue-34-2026-12-08",
+    "date": "2026-12-08",
+    "year": 2026,
+    "month": 12,
+    "day": 8,
+    "label": "8",
+    "kicker": "第 34 期",
+    "weekday": "星期二",
+    "issue": 34,
+    "kind": "daily",
+    "count": 30,
+    "coverage": "2026年12月8日",
+    "window": "2026年12月8日",
+    "jump": [
+      "2026-12-08"
+    ],
+    "title": "2026年12月8日 星期二",
+    "path": "2026/12/08.html",
+    "summary": "第34期共 30 条。重点落在 Anthropic 关于编程智能体与社会科学研究的随机对照试验、GitHub Copilot Fusion 全面可用、Cohere 开放权重语音识别模型 Transcribe 2、阿里视频生成模型 HappyWan、MiniMax 开源 MFlashKV，以及 Meta Muse 在欧盟上线等。",
+    "highlights": [
+      {
+        "n": "01",
+        "id": "item-r1",
+        "title": "Anthropic 随机对照试验：给 400 名社会科学研究者开放 Claude Code 六个月，他们启动的实证研究项目多 14%，但提交或发布的论文没有增加。"
+      },
+      {
+        "n": "02",
+        "id": "item-t1",
+        "title": "GitHub Copilot Fusion 全面可用：官方称在 Artificial Analysis 编程代理指数排名第一，单任务成本约为 Claude Code 搭配 Opus 5.5 的三分之一。"
+      },
+      {
+        "n": "03",
+        "id": "item-r2",
+        "title": "Cohere 以 Apache 2.0 发布开放权重语音识别模型 Transcribe 2 和 4.5 亿参数的 Nano 版。"
+      },
+      {
+        "n": "04",
+        "id": "item-i2",
+        "title": "阿里发布视频生成模型 HappyWan：单次原生生成最长 45 秒，最多接收 70 个参考素材，API 最低每秒 0.3 元。"
+      },
+      {
+        "n": "05",
+        "id": "item-r3",
+        "title": "MiniMax 开源 MFlashKV：加速器直接读写远端 NVMe SSD 中的 KV 缓存，称全国产 SSD 方案可降低约 99.4% 的 KV 缓存成本，已适配昇腾 950DT。"
+      },
+      {
+        "n": "06",
+        "id": "item-i1",
+        "title": "Meta 个人人工智能智能体 Muse 即日起在欧盟上线，可在应用内或 WhatsApp 中对话并跨应用执行任务。"
+      },
+      {
+        "n": "07",
+        "id": "item-d2",
+        "title": "404 Media：美国新罕布什尔州司法部正在审查 Apple Watch 可持续监听环境声音的新人工智能功能。"
+      }
+    ]
+    },
+    {
     "id": "issue-33-2026-12-07",
     "date": "2026-12-07",
     "year": 2026,
