@@ -2,6 +2,64 @@
   "publication": "AI 科技日报",
   "issues": [
     {
+    "id": "issue-35-2026-12-09",
+    "date": "2026-12-09",
+    "year": 2026,
+    "month": 12,
+    "day": 9,
+    "label": "9",
+    "kicker": "第 35 期",
+    "weekday": "星期三",
+    "issue": 35,
+    "kind": "daily",
+    "count": 36,
+    "coverage": "2026年12月9日",
+    "window": "2026年12月9日",
+    "jump": [
+      "2026-12-09"
+    ],
+    "title": "2026年12月9日 星期三",
+    "path": "2026/12/09.html",
+    "summary": "第35期共 36 条。重点落在谷歌图像模型 Nano Banana 3、Anthropic 研究中 Claude 协助发现的矮行星候选体、OpenAI 协调的 .NET 严重漏洞响应、Anthropic 限制用 Claude 破解广泛使用的密码学（后续）、Meta 小型模型 Muse Ember 1.1，以及 Nothing 首款 AI 设备 Ear (note) 等。",
+    "highlights": [
+      {
+        "n": "01",
+        "id": "item-r1",
+        "title": "谷歌发布图像模型 Nano Banana 3：可点选隔离单个对象、把图片拆成可编辑图层，支持透明背景和 SVG 输出。"
+      },
+      {
+        "n": "02",
+        "id": "item-r2",
+        "title": "Anthropic 研究：多伦多大学博士生让 Claude Fable 5.2 在公开望远镜档案中寻找「第九行星」，不到五小时找到一颗直径约 700–900 公里的矮行星候选体。"
+      },
+      {
+        "n": "03",
+        "id": "item-t6",
+        "title": "OpenAI：Searchlight Cyber 用 Codex 和 Daybreak 发现 Windows 上 .NET Framework 的严重漏洞，OpenAI 协调响应，微软已发布安全更新。"
+      },
+      {
+        "n": "04",
+        "id": "item-i1",
+        "title": "后续：Anthropic 更新使用政策并扩展网络安全防护，禁止用 Claude 开发破解广泛使用的密码学的新方法。"
+      },
+      {
+        "n": "05",
+        "id": "item-r4",
+        "title": "Meta 发布小型高效模型 Muse Ember 1.1：单任务成本约为 Ember 1.0 的一半，12 月 15 日前免费。"
+      },
+      {
+        "n": "06",
+        "id": "item-d2",
+        "title": "Nothing 推出首款 AI 设备 Ear (note)：199 美元的耳机，充电盒像复古录音机，支持会议录音、转录和摘要。"
+      },
+      {
+        "n": "07",
+        "id": "item-i2",
+        "title": "微软布拉德·史密斯提出五点 AI 安全行动方案，呼吁美国国会在 2027 年上半年通过两党合作的 AI 安全立法。"
+      }
+    ]
+    },
+    {
     "id": "issue-34-2026-12-08",
     "date": "2026-12-08",
     "year": 2026,
