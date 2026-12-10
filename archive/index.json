@@ -2,6 +2,64 @@
   "publication": "AI 科技日报",
   "issues": [
     {
+    "id": "issue-36-2026-12-10",
+    "date": "2026-12-10",
+    "year": 2026,
+    "month": 12,
+    "day": 10,
+    "label": "10",
+    "kicker": "第 36 期",
+    "weekday": "星期四",
+    "issue": 36,
+    "kind": "daily",
+    "count": 35,
+    "coverage": "2026年12月10日",
+    "window": "2026年12月10日",
+    "jump": [
+      "2026-12-10"
+    ],
+    "title": "2026年12月10日 星期四",
+    "path": "2026/12/10.html",
+    "summary": "第36期共 35 条。重点落在 OpenAI 公布的 ChatGPT / Codex 单次查询能耗与用水技术报告、谷歌面向全球企业扩展的 Gemini 智能体与「minis」、Anthropic 关于预训练数据与失对齐的对齐科学博客、Google AI Ultra 订阅接入第三方编程智能体的试点、博通第四季度 AI 芯片收入，以及 AI 搜索公司 Exa 的 5 亿美元融资等。",
+    "highlights": [
+      {
+        "n": "01",
+        "id": "item-r1",
+        "title": "OpenAI 发布技术报告：典型一次 ChatGPT / Codex 查询耗电中位数约 0.33 瓦时，并首次同时统计数据中心用水和发电用水。"
+      },
+      {
+        "n": "02",
+        "id": "item-d1",
+        "title": "谷歌面向全球企业扩展 Gemini 智能体：进入 Workspace，推出「minis」同事智能体，管理员可加入 Claude Opus 5.5 和 Sonnet 5.5。"
+      },
+      {
+        "n": "03",
+        "id": "item-r2",
+        "title": "Anthropic 对齐科学博客：多条证据表明预训练数据会助长模型失对齐，建议过滤高风险预训练数据。"
+      },
+      {
+        "n": "04",
+        "id": "item-t1",
+        "title": "谷歌启动试点：Google AI Ultra 订阅用户可在 Amp、OpenCode、Pi 等第三方编程智能体中使用 Gemini 4 模型。"
+      },
+      {
+        "n": "05",
+        "id": "item-c1",
+        "title": "博通 2026 财年第四季度营收 354 亿美元，同比增长 97%；AI 芯片业务收入同比增长 245% 至 223 亿美元。"
+      },
+      {
+        "n": "06",
+        "id": "item-i1",
+        "title": "AI 搜索创业公司 Exa 以 70 亿美元估值完成 5 亿美元 D 轮融资，距上一轮 7 个月估值约为三倍。"
+      },
+      {
+        "n": "07",
+        "id": "item-r6",
+        "title": "小米罗福莉介绍 MiMiMo 技术：循环执行部分模型层，约 7000 亿参数 MoE 模型仅增加 0.74% 参数量。"
+      }
+    ]
+    },
+    {
     "id": "issue-35-2026-12-09",
     "date": "2026-12-09",
     "year": 2026,
