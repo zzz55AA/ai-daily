@@ -2,6 +2,74 @@
   "publication": "AI 科技日报",
   "issues": [
     {
+    "id": "issue-38-2026-12-12",
+    "date": "2026-12-12",
+    "year": 2026,
+    "month": 12,
+    "day": 12,
+    "label": "12",
+    "kicker": "第 38 期",
+    "weekday": "星期六",
+    "issue": 38,
+    "kind": "daily",
+    "count": 35,
+    "coverage": "2026年12月12日",
+    "window": "2026年12月12日",
+    "jump": [
+      "2026-12-12"
+    ],
+    "title": "2026年12月12日 星期六",
+    "path": "2026/12/12.html",
+    "summary": "第38期共 35 条（含 08:00 后补拉的尾段 2 条）。重点落在 OpenAI 发布新旗舰模型 GPT-6.3 Astra、Meta 发布长期个人智能体基准 PSIVal、Anthropic 更新风险报告、Google DeepMind 用 AI 缓解电网拥堵、商汤开源实时交互数字人模型 SenseNova Realita、Thinking Machines 开放 Inkling 2 Mini Base 权重、AWS 推出预览版 Claude Managed Agents for Amazon Bedrock，以及 Anthropic 联合创始人向美国儿童赠股等。",
+    "highlights": [
+      {
+        "n": "01",
+        "id": "item-r1",
+        "title": "OpenAI 发布新旗舰模型 GPT-6.3 Astra：首次原生理解音频和视频，推出可连续工作一天以上的 persistent mode"
+      },
+      {
+        "n": "02",
+        "id": "item-r2",
+        "title": "Meta 超级智能实验室发布 PSIVal：衡量个人 AI 智能体在数周、数月尺度上能否持续创造价值的长期基准"
+      },
+      {
+        "n": "03",
+        "id": "item-r3",
+        "title": "Anthropic 更新 8 月风险报告：失对齐灾难性风险仍为「低」但较 8 月上升，AI 研发自动化风险由「低」改为「不确定」"
+      },
+      {
+        "n": "04",
+        "id": "item-r4",
+        "title": "Google DeepMind 发布 CANOS-PST 和 CANOS-Switch：用毫秒级计算为电网寻找绕开输电瓶颈的方案"
+      },
+      {
+        "n": "05",
+        "id": "item-r5",
+        "title": "商汤开源实时交互数字人生成模型 SenseNova Realita：动作指令最快约 0.71 秒切换一次，单次可连续生成 24 小时"
+      },
+      {
+        "n": "06",
+        "id": "item-r7",
+        "title": "Thinking Machines 发布开放权重基础模型 Inkling 2 Mini Base，供研究模型性格与对齐"
+      },
+      {
+        "n": "07",
+        "id": "item-t1",
+        "title": "AWS 推出预览版 Claude Managed Agents for Amazon Bedrock：由 AWS 运营智能体循环并处理数据，工具在用户控制的环境中运行"
+      },
+      {
+        "n": "08",
+        "id": "item-c2",
+        "title": "雷鸟创新发布第四代彩色光学系统「夏威夷」：萤火光引擎 2.0 采用定制 Micro LED，像素中心间距 4 微米"
+      },
+      {
+        "n": "09",
+        "id": "item-i1",
+        "title": "Anthropic 联合创始人、首席计算官 Tom Brown 夫妇将把个人持有的 Anthropic 股票赠给近 2000 万名美国儿童，按当日价格约值 24 亿美元"
+      }
+    ]
+    },
+    {
     "id": "issue-37-2026-12-11",
     "date": "2026-12-11",
     "year": 2026,
