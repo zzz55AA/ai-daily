@@ -2,6 +2,64 @@
   "publication": "AI 科技日报",
   "issues": [
     {
+    "id": "issue-37-2026-12-11",
+    "date": "2026-12-11",
+    "year": 2026,
+    "month": 12,
+    "day": 11,
+    "label": "11",
+    "kicker": "第 37 期",
+    "weekday": "星期五",
+    "issue": 37,
+    "kind": "daily",
+    "count": 37,
+    "coverage": "2026年12月11日",
+    "window": "2026年12月11日",
+    "jump": [
+      "2026-12-11"
+    ],
+    "title": "2026年12月11日 星期五",
+    "path": "2026/12/11.html",
+    "summary": "第37期共 37 条。重点落在 Claude Duet 结束研究预览并面向 150 多个国家开放、OpenAI 用 GPT-6.2 Astra 从冷冻电镜数据重建分子结构的 CryoAnalysisBench、DeepMind 的 AlphaFold Kinome、小米 18 标准版与小米 AI 眼镜 Pro 发布、谷歌两款 Gemini 语音转文字模型、Anthropic 关于 AI 能力加速的研究，以及 Anthropic CEO 达里奥·阿莫代伊当选《时代》2026 年度人物等。",
+    "highlights": [
+      {
+        "n": "01",
+        "id": "item-t1",
+        "title": "Claude Duet 结束研究预览：主动式工作智能体面向 150 多个国家的 Pro、Max、Ultra 和 Team 订阅用户开放，无需候补"
+      },
+      {
+        "n": "02",
+        "id": "item-r1",
+        "title": "OpenAI 发布 CryoAnalysisBench：GPT-6.2 Astra 能从冷冻电镜原始数据重建分子结构，部分数据集几小时完成，通常需要数周"
+      },
+      {
+        "n": "03",
+        "id": "item-r2",
+        "title": "DeepMind 推出 AlphaFold Kinome：预测激酶如何开关蛋白质上的分子开关，与 EMBL-EBI 发布 6 个物种的 1.5 亿多条预测"
+      },
+      {
+        "n": "04",
+        "id": "item-d1",
+        "title": "小米发布 Xiaomi 18 标准版：第六代骁龙 8 至尊版、徕卡「双 2 亿」影像、7250mAh 电池，5499 元起"
+      },
+      {
+        "n": "05",
+        "id": "item-t2",
+        "title": "谷歌发布两款语音转文字模型 Gemini Transcribe 1 与 Transcribe Live 1：离线版单次可处理最长 8 小时音频"
+      },
+      {
+        "n": "06",
+        "id": "item-r3",
+        "title": "Anthropic 研究《理解 AI 能力的加速》：219 个情景中多数显示 2028 年底能力指数超过 300"
+      },
+      {
+        "n": "07",
+        "id": "item-i1",
+        "title": "Anthropic CEO 达里奥·阿莫代伊当选美国《时代》杂志 2026 年度人物"
+      }
+    ]
+    },
+    {
     "id": "issue-36-2026-12-10",
     "date": "2026-12-10",
     "year": 2026,
