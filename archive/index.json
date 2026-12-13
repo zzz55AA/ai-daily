@@ -2,6 +2,79 @@
   "publication": "AI 科技日报",
   "issues": [
     {
+    "id": "issue-39-2026-12-13",
+    "date": "2026-12-13",
+    "year": 2026,
+    "month": 12,
+    "day": 13,
+    "label": "13",
+    "kicker": "第 39 期",
+    "weekday": "星期日",
+    "issue": 39,
+    "kind": "daily",
+    "count": 35,
+    "coverage": "2026年12月13日",
+    "window": "2026年12月13日",
+    "jump": [
+      "2026-12-13"
+    ],
+    "title": "2026年12月13日 星期日",
+    "path": "2026/12/13.html",
+    "summary": "第39期共 35 条。重点落在 OpenAI 在 GitHub 数学仓库新增 12 篇论文、DeepSeek Harness 发布 0.3.0-rc.1、ACE Music v1 Flash 开源、Neovim 内置终端改用 libghostty、Counterpoint 预计智能手机 SoC 出货量下降、Kimi 与华为昇腾完成 K3.1 Pro 超节点训推适配，以及报道称 OpenAI 首款消费级 AI 硬件推迟至 2027 年公布。B 站已并入 16 条视频，包括本地部署实测、推理引擎与芯片讲解，以及苹果折叠屏 iPhone Duo 百万次折叠测试。",
+    "highlights": [
+      {
+        "n": "01",
+        "id": "item-r1",
+        "title": "OpenAI 在 GitHub 数学仓库新增 12 篇论文，涉及 Schanuel 猜想、abc 猜想，以及数域 Dedekind zeta 函数的广义黎曼猜想。"
+      },
+      {
+        "n": "02",
+        "id": "item-t1",
+        "title": "DeepSeek Harness 发布 0.3.0-rc.1，新增代码审阅页面、MCP 与 CLI 连接器管理，以及 QQ、Telegram、飞书等即时通讯插件。"
+      },
+      {
+        "n": "03",
+        "id": "item-t2",
+        "title": "音乐生成模型 ACE Music v1 Flash 开源，最低可在 8GB 显存的笔记本 GPU 上运行，最长生成 10 分钟歌曲。"
+      },
+      {
+        "n": "04",
+        "id": "item-t3",
+        "title": "Neovim 的内置终端改为基于 libghostty，回滚内容在调整窗口宽度时能正确重新换行。"
+      },
+      {
+        "n": "05",
+        "id": "item-c1",
+        "title": "Counterpoint 预计 2026 年全球智能手机 SoC 出货量同比下降 20%，新一代旗舰 SoC 售价较上一代提升约 20%。"
+      },
+      {
+        "n": "06",
+        "id": "item-i1",
+        "title": "月之暗面 Kimi 与华为昇腾完成 K3.1 Pro 超节点训推适配，包括 128 卡昇腾 Atlas 950 SuperPOD 的 LoRA 训练微调验证。"
+      },
+      {
+        "n": "07",
+        "id": "item-i2",
+        "title": "报道称 OpenAI 首款消费级 AI 硬件推迟至 2027 年公布。"
+      },
+      {
+        "n": "08",
+        "id": "item-p2",
+        "title": "Greg Brockman：软件正在变得可随意丢弃，而品味正在成为护城河。"
+      },
+      {
+        "n": "09",
+        "id": "item-b1",
+        "title": "B 站 UP 主实测：在 RTX 3060 上把 350 亿参数的 Qwen4 压成 1-bit，显存占用 6.92 GiB，峰值速度约为基线的 12.6 倍。"
+      },
+      {
+        "n": "10",
+        "id": "item-b15",
+        "title": "B 站视频展示苹果折叠屏 iPhone Duo 一百万次机械折叠测试，折到第 1,000,000 次后屏幕仍正常显示。"
+      }
+    ]
+    },
+    {
     "id": "issue-38-2026-12-12",
     "date": "2026-12-12",
     "year": 2026,
