@@ -2,6 +2,69 @@
   "publication": "AI 科技日报",
   "issues": [
     {
+    "id": "issue-40-2026-12-14",
+    "date": "2026-12-14",
+    "year": 2026,
+    "month": 12,
+    "day": 14,
+    "label": "14",
+    "kicker": "第 40 期",
+    "weekday": "星期一",
+    "issue": 40,
+    "kind": "daily",
+    "count": 36,
+    "coverage": "2026年12月14日",
+    "window": "2026年12月14日",
+    "jump": [
+      "2026-12-14"
+    ],
+    "title": "2026年12月14日 星期一",
+    "path": "2026/12/14.html",
+    "summary": "第40期共 36 条。重点包括 Simon Willison 拆解 GPT-6.3 Astra 的视频与 3D 创作、古尔曼披露的苹果 2027 年产品路线图、中国信通院公布的 11 月国内手机出货量、三星考虑投资 Rebellions，以及 MiniMax M Plan 上线 DeepSeek Flash。视频板块收录 9 条 B 站视频（仅依据简介）。",
+    "highlights": [
+      {
+        "n": "01",
+        "id": "item-r1",
+        "title": "Simon Willison 拆解 GPT-6.3 Astra 的视频与 3D 创作：模型用生成图片加自写的 C++ 动画引擎制作视频。"
+      },
+      {
+        "n": "02",
+        "id": "item-d1",
+        "title": "古尔曼：苹果 2027 年将推出史上最多的新 iPhone，并计划首款智能眼镜、带摄像头的 AirPods 等 AI 设备。"
+      },
+      {
+        "n": "03",
+        "id": "item-d2",
+        "title": "中国信通院：2026 年 11 月国内市场手机出货量 2090.3 万部，同比下降 30.7%。"
+      },
+      {
+        "n": "04",
+        "id": "item-c1",
+        "title": "消息称三星电子考虑向韩国 AI 芯片企业 Rebellions 投资约 3000 亿韩元。"
+      },
+      {
+        "n": "05",
+        "id": "item-t1",
+        "title": "MiniMax M Plan 订阅上线自部署的 DeepSeek Flash，官方称 M4 规划、Flash 执行时 Token 成本降低 72%。"
+      },
+      {
+        "n": "06",
+        "id": "item-t2",
+        "title": "Keras 支持超低比特量化，包括 TernaryDense、2-bit 打包和 GPTQ/AWQ。"
+      },
+      {
+        "n": "07",
+        "id": "item-r2",
+        "title": "量子位智库发布《2026年度AI十大趋势报告》。"
+      },
+      {
+        "n": "08",
+        "id": "item-p2",
+        "title": "Ethan Mollick 让 GPT-6.3 Astra 逐一设想 1,012 个行业如何被 AI 改变，称 AI 写了 300,439 个词。"
+      }
+    ]
+    },
+    {
     "id": "issue-39-2026-12-13",
     "date": "2026-12-13",
     "year": 2026,
