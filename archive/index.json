@@ -2,6 +2,69 @@
   "publication": "AI 科技日报",
   "issues": [
     {
+    "id": "issue-41-2026-12-15",
+    "date": "2026-12-15",
+    "year": "2026",
+    "month": "12",
+    "day": "15",
+    "label": "15",
+    "kicker": "第 41 期",
+    "weekday": "星期二",
+    "issue": "41",
+    "kind": "daily",
+    "count": "60",
+    "coverage": "2026年12月15日",
+    "window": "2026年12月15日",
+    "jump": [
+      "2026-12-15"
+    ],
+    "title": "2026年12月15日 星期二",
+    "path": "2026/12/15.html",
+    "summary": "第41期共 60 条。重点包括 DeepSeek 发布 DeepSeek-V4.1-Flash-1214、OpenAI 推出 Skydive、谷歌推出新的 Gemini 智能体、苹果发布 27.3 软件更新，以及 Claude 上线自制主屏幕小组件测试版。视频板块收录 9 条 B 站视频（仅依据简介）。",
+    "highlights": [
+      {
+        "n": "01",
+        "id": "item-r1",
+        "title": "DeepSeek 发布 DeepSeek-V4.1-Flash-1214，英伟达 GPU 与昇腾 950DT 联合训练，强化长程智能体和自动电脑操作，API 价格不变，权重开放。"
+      },
+      {
+        "n": "02",
+        "id": "item-r2",
+        "title": "OpenAI 推出 Skydive，在 ChatGPT macOS 桌面应用中用语音或文字实时操控电脑，官方称速度超过现有电脑操作能力的 10 倍。"
+      },
+      {
+        "n": "03",
+        "id": "item-r3",
+        "title": "谷歌推出新的 Gemini 智能体，并升级 Gemini Live，可在一个连续对话里后台处理日程、邮件和跑腿事务。"
+      },
+      {
+        "n": "04",
+        "id": "item-d1",
+        "title": "苹果发布 27.3 软件更新，Siri AI 扩展能力；中国用户迎来首批 Apple 智能功能，部分体验接入阿里千问。"
+      },
+      {
+        "n": "05",
+        "id": "item-t1",
+        "title": "Claude 上线自制主屏幕小组件测试版和 Enterprise 模型路由器测试版，Plugins API 正式可用。"
+      },
+      {
+        "n": "06",
+        "id": "item-r4",
+        "title": "Meta 发布代码证明研究，把霍尔逻辑嵌入 Lean，并开源 code-proof 智能体技能。"
+      },
+      {
+        "n": "07",
+        "id": "item-i1",
+        "title": "Perplexity CEO 称公司以 350 亿美元估值完成一轮融资，英伟达大量参与。"
+      },
+      {
+        "n": "08",
+        "id": "item-c1",
+        "title": "消息称三星电子将于明年 3 月全球首次量产 HBM4E，比原计划提前约 3 个月。"
+      }
+    ]
+    },
+    {
     "id": "issue-40-2026-12-14",
     "date": "2026-12-14",
     "year": 2026,
