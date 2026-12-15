@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="color-scheme" content="light">
 <meta name="format-detection" content="telephone=no">
-<meta name="description" content="深度研究专栏：AI 科技日报站点的专题长文，与日报分开计数。目前 16 篇：密码学不安与后量子迁移：从 Anthropic 格论文到证书生态加速、大模型「自我递归改进」：经典 RSI 与 2026 年实验室话术、拆解蚂蚁灵波 LingBot 开源栈：从「通用大脑」到 Map 2.0 与 Navi、实时语音 AI，为什么终于能接上话、大模型如何训练、蒸馏，又如何防止被蒸馏、AI如何理解连续视频，而不只是几张截图、拆解宇树G1：从仿真训练、遥操作到真机控制、长任务 Agent 如何可靠接续工作、上下文工程：每一步给模型看什么、实时WebRTC深度讲义｜协议、会话、播放与恢复、Karpathy 2023 Intro to LLMs 独立深读、Karpathy 2025 LLM 讲座深度图解、OpenSpec 深度报告、Superpowers 深度报告、图解 poteto 的 AI Engineer 演讲与 pstack、Matt Pocock Skills 深度研究。">
+<meta name="description" content="深度研究专栏：AI 科技日报站点的专题长文，与日报分开计数。目前 18 篇：Meta「Code Proof For Everybody」深度报告：把霍尔逻辑放进 Lean，以及实际怎么用、Ponytail 深度报告：让编程智能体少写、先复用、不砍安全、密码学不安与后量子迁移：从 Anthropic 格论文到证书生态加速、大模型「自我递归改进」：经典 RSI 与 2026 年实验室话术、拆解蚂蚁灵波 LingBot 开源栈：从「通用大脑」到 Map 2.0 与 Navi、实时语音 AI，为什么终于能接上话、大模型如何训练、蒸馏，又如何防止被蒸馏、AI如何理解连续视频，而不只是几张截图、拆解宇树G1：从仿真训练、遥操作到真机控制、长任务 Agent 如何可靠接续工作、上下文工程：每一步给模型看什么、实时WebRTC深度讲义｜协议、会话、播放与恢复、Karpathy 2023 Intro to LLMs 独立深读、Karpathy 2025 LLM 讲座深度图解、OpenSpec 深度报告、Superpowers 深度报告、图解 poteto 的 AI Engineer 演讲与 pstack、Matt Pocock Skills 深度研究。">
 <meta name="theme-color" content="#fbfaf7">
 <title>深度研究 · AI 科技日报</title>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='4' fill='%231c1b19'/%3E%3Cpath d='M8 10h16M8 16h12M8 22h9' stroke='%23fbfaf7' stroke-width='1.7' stroke-linecap='square'/%3E%3C/svg%3E">
@@ -61,7 +61,29 @@ a:focus-visible{outline:2px solid #3b6fd8;outline-offset:3px}
   </nav>
 </header>
 <main>
-  <p class="count">已发布 16 篇</p>
+  <p class="count">已发布 18 篇</p>
+
+  <article class="paper">
+    <h2><a href="research-code-proof.html">Meta「Code Proof For Everybody」深度报告：把霍尔逻辑放进 Lean，以及实际怎么用</a></h2>
+    <ul class="tagrow">
+      <li class="tag">主题 · Leanified Hoare Logic 与 code-proof 的 Cert、Flight、Breeze</li>
+      <li class="tag date">2026-12-15</li>
+    </ul>
+    <p class="blurb">读 Meta 2026-12-14 研究原文、LHL 技术报告和三个开源仓库，讲清 LHL 如何把霍尔逻辑嵌入 Lean，以及 Cert、Flight、Breeze 三条路线的保证、证据和边界，并整理实际安装、选路线和读报告的用法。</p>
+    <p class="note">边界说明：核验时间 2026-12-15（北京时间）。安装与运行步骤未实跑。原文写 Flight 覆盖 14 种语言，仓库列出 15 种起步示例语义，稿内并列记录。</p>
+    <p class="more"><a href="research-code-proof.html">阅读全文 →</a></p>
+  </article>
+
+  <article class="paper">
+    <h2><a href="research-ponytail.html">Ponytail 深度报告：让编程智能体少写、先复用、不砍安全</a></h2>
+    <ul class="tagrow">
+      <li class="tag">主题 · DietrichGebert/ponytail，编程智能体的最小完整改动技能</li>
+      <li class="tag date">2026-12-15</li>
+    </ul>
+    <p class="blurb">以仓库 README、技能文件、安装说明和官方基准结果为准，讲清 Ponytail 如何让编程智能体先读触及面、再按复用阶梯做最小完整改动，以及安装、日常用法、审查与 task-to-pr 的边界。</p>
+    <p class="note">边界说明：核验提交 c018488，版本 v5.4.0。安装脚本未实跑。官方基准数字来自 Claude Code 与 Opus 5.5，不能当成每个仓库都会省下的比例。</p>
+    <p class="more"><a href="research-ponytail.html">阅读全文 →</a></p>
+  </article>
 
   <article class="paper">
     <h2><a href="research-pqc.html">密码学不安与后量子迁移：从 Anthropic 格论文到证书生态加速</a></h2>
@@ -240,7 +262,7 @@ a:focus-visible{outline:2px solid #3b6fd8;outline-offset:3px}
   </article>
 </main>
 <footer class="foot">
-  <p>深度研究共 16 篇，与 <a href="index.html">日报</a> 分开计数。日报归档与历史期次不受影响。</p>
+  <p>深度研究共 18 篇，与 <a href="index.html">日报</a> 分开计数。日报归档与历史期次不受影响。</p>
 </footer>
 </div>
 </body>
