@@ -41,9 +41,11 @@
 
 ## 深度研究
 
-专题长文专栏，与日报分开计数，不并入日报归档，也不占用日报期号。目前 16 篇：
+专题长文专栏，与日报分开计数，不并入日报归档，也不占用日报期号。目前 18 篇：
 
 - [深度研究专栏首页](research.html)
+- [Meta「Code Proof For Everybody」深度报告：把霍尔逻辑放进 Lean，以及实际怎么用](research-code-proof.html) — 2026-12-15（LHL、Cert / Flight / Breeze；安装与运行未实跑）
+- [Ponytail 深度报告：让编程智能体少写、先复用、不砍安全](research-ponytail.html) — 2026-12-15（DietrichGebert/ponytail v5.4.0；安装未实跑）
 - [密码学不安与后量子迁移：从 Anthropic 格论文到证书生态加速](research-pqc.html) — 2026-12-05（PQC 与 QKD 的区别；格论文渐近结果与现行参数；NSA 原文本轮未打开，RSA 破解属传闻）
 - [大模型「自我递归改进」：经典 RSI 与 2026 年实验室话术](research-rsi.html) — 2026-11-30（经典定义与 2026 年实验室公开文本；FT 全文未打开，HAI 演讲未核字幕）
 - [拆解蚂蚁灵波 LingBot 开源栈：从「通用大脑」到 Map 2.0 与 Navi](research-lingbot-robbyant.html) — 2026-11-28（官方文档、仓库与技术报告；未运行权重或真机；许可需按模块拆开）
