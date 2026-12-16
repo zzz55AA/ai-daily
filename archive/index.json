@@ -2,6 +2,69 @@
   "publication": "AI 科技日报",
   "issues": [
     {
+    "id": "issue-42-2026-12-16",
+    "date": "2026-12-16",
+    "year": "2026",
+    "month": "12",
+    "day": "16",
+    "label": "16",
+    "kicker": "第 42 期",
+    "weekday": "星期三",
+    "issue": "42",
+    "kind": "daily",
+    "count": "78",
+    "coverage": "2026年12月16日",
+    "window": "2026年12月16日",
+    "jump": [
+      "2026-12-16"
+    ],
+    "title": "2026年12月16日 星期三",
+    "path": "2026/12/16.html",
+    "summary": "第42期共 78 条。重点包括 谷歌发布 Gemini Decision 2 决策模型、Google DeepMind 发布音乐模型 Lyria 4、OpenAI 发布「动态怪异机器编程」研究、Claude 多项更新，以及 Anthropic 内部运行约 4.3 万个智能体的披露。视频板块收录 11 条 B 站视频和 1 条 YouTube 视频（均仅依据简介）。",
+    "highlights": [
+      {
+        "n": "01",
+        "id": "item-r1",
+        "title": "谷歌发布 Gemini Decision 2 决策模型，在 Artificial Analysis Decision Index 上得 79 分并列第一，时延降至 120–170 毫秒，价格不变。"
+      },
+      {
+        "n": "02",
+        "id": "item-r2",
+        "title": "Google DeepMind 发布音乐模型 Lyria 4，先规划带时间戳的歌曲结构，支持音频参考和分段编辑，最长生成 5 分钟。"
+      },
+      {
+        "n": "03",
+        "id": "item-r3",
+        "title": "OpenAI 发布研究「动态怪异机器编程」，推理模型可在运行中针对实时目标调整漏洞利用，在 NGINX 测试中每次都实现代码执行。"
+      },
+      {
+        "n": "04",
+        "id": "item-t1",
+        "title": "Claude 多项更新：Claude Science 并入网页版和桌面版 Claude，Salesforce in Claude 正式可用，Claude Code 支持语音对话。"
+      },
+      {
+        "n": "05",
+        "id": "item-r4",
+        "title": "Anthropic 研究所披露，内部同时运行约 4.3 万个智能体，远超约 5300 名员工，扩大智能体团队可预测地加快任务完成。"
+      },
+      {
+        "n": "06",
+        "id": "item-d3",
+        "title": "Meta 为 AI 智能体 Muse 推出 Windows 原生客户端，支持 x64 和 ARM64。"
+      },
+      {
+        "n": "07",
+        "id": "item-i2",
+        "title": "《纽约时报》与谷歌达成多年期 AI 内容授权协议，允许谷歌用其文章训练模型并在 AI 产品中展示摘要和摘录。"
+      },
+      {
+        "n": "08",
+        "id": "item-c1",
+        "title": "海光正式发布深算四号 DCU-4G 加速器，配备 288GB 显存、7.2TB/s 带宽，支持 MXFP4 与 NVFP4。"
+      }
+    ]
+    },
+    {
     "id": "issue-41-2026-12-15",
     "date": "2026-12-15",
     "year": "2026",
