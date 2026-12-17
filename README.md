@@ -43,9 +43,10 @@
 
 ## 深度研究
 
-专题长文专栏，与日报分开计数，不并入日报归档，也不占用日报期号。目前 18 篇：
+专题长文专栏，与日报分开计数，不并入日报归档，也不占用日报期号。目前 19 篇：
 
 - [深度研究专栏首页](research.html)
+- [重思 Claude Code 最佳实践：从提示词转向运行环境](research-claude-code-practices.html) — 2026-12-18（逐节转述 Lydia Hallie 2026-12-16 文章；原文主张与分析判断分开标注）
 - [Meta「Code Proof For Everybody」深度报告：把霍尔逻辑放进 Lean，以及实际怎么用](research-code-proof.html) — 2026-12-15（LHL、Cert / Flight / Breeze；安装与运行未实跑）
 - [Ponytail 深度报告：让编程智能体少写、先复用、不砍安全](research-ponytail.html) — 2026-12-15（DietrichGebert/ponytail v5.4.0；安装未实跑）
 - [密码学不安与后量子迁移：从 Anthropic 格论文到证书生态加速](research-pqc.html) — 2026-12-05（PQC 与 QKD 的区别；格论文渐近结果与现行参数；NSA 原文本轮未打开，RSA 破解属传闻）
