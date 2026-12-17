@@ -2,6 +2,69 @@
   "publication": "AI 科技日报",
   "issues": [
     {
+    "id": "issue-43-2026-12-17",
+    "date": "2026-12-17",
+    "year": "2026",
+    "month": "12",
+    "day": "17",
+    "label": "17",
+    "kicker": "第 43 期",
+    "weekday": "星期四",
+    "issue": "43",
+    "kind": "daily",
+    "count": "71",
+    "coverage": "2026年12月17日",
+    "window": "2026年12月17日",
+    "jump": [
+      "2026-12-17"
+    ],
+    "title": "2026年12月17日 星期四",
+    "path": "2026/12/17.html",
+    "summary": "第43期共 71 条。重点包括 谷歌发布 Gemini Live Duplex 1 与 Gemini Live 1、谷歌发布网络安全模型 Gemini Titanium、Meta 发布 Muse Video 2 和 Muse Image 2、Anthropic 与 Arm 推进模型硬件标准 MHS，以及 Claude for Outlook 正式向所有付费方案开放。视频板块收录 9 条 B 站视频和 3 条 YouTube 视频（均仅依据简介或标题）。",
+    "highlights": [
+      {
+        "n": "01",
+        "id": "item-r1",
+        "title": "谷歌发布 Gemini Live Duplex 1 与 Gemini Live 1：Live Duplex 1 是首个可同时看、听、说的全双工模型，登上 Artificial Analysis 语音对话指数第一。"
+      },
+      {
+        "n": "02",
+        "id": "item-r2",
+        "title": "谷歌发布前沿网络安全模型 Gemini Titanium，Chrome 中发现的已验证漏洞是同类竞品的 5 倍，通过新设的 Fairwind Beacon 层级限制开放。"
+      },
+      {
+        "n": "03",
+        "id": "item-r3",
+        "title": "Meta 发布 Muse Video 2 和 Muse Image 2，支持多镜头生成、视频延长与局部编辑，单段最长 30 秒且音画同步。"
+      },
+      {
+        "n": "04",
+        "id": "item-r4",
+        "title": "Anthropic 与 Arm 推进模型硬件标准 MHS，让 AI 智能体安全操作传感器、机器人等物理设备，后续计划开源。"
+      },
+      {
+        "n": "05",
+        "id": "item-t1",
+        "title": "Claude for Outlook 正式向所有付费方案开放，Word 重做修订模式，PowerPoint 可并行制作多张幻灯片。"
+      },
+      {
+        "n": "06",
+        "id": "item-c1",
+        "title": "SemiAnalysis 称 OpenAI 首款自研推理芯片 Jalapeño 每瓦性能约为英伟达 Vera Rubin NVL72 的 17 倍。"
+      },
+      {
+        "n": "07",
+        "id": "item-i1",
+        "title": "谷歌与美国 FTC 就面向儿童的 AI 搜索功能达成和解，同意支付 10 亿美元，学校和家长可选择关闭 AI 搜索功能。"
+      },
+      {
+        "n": "08",
+        "id": "item-d1",
+        "title": "据彭博社报道，苹果缩减 Vision Pro 销售，美国 99% 的门店无法提供到店取货。"
+      }
+    ]
+    },
+    {
     "id": "issue-42-2026-12-16",
     "date": "2026-12-16",
     "year": "2026",
