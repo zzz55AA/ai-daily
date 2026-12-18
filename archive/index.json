@@ -2,6 +2,69 @@
   "publication": "AI 科技日报",
   "issues": [
     {
+    "id": "issue-44-2026-12-18",
+    "date": "2026-12-18",
+    "year": "2026",
+    "month": "12",
+    "day": "18",
+    "label": "18",
+    "kicker": "第 44 期",
+    "weekday": "星期五",
+    "issue": "44",
+    "kind": "daily",
+    "count": "68",
+    "coverage": "2026年12月18日",
+    "window": "2026年12月18日",
+    "jump": [
+      "2026-12-18"
+    ],
+    "title": "2026年12月18日 星期五",
+    "path": "2026/12/18.html",
+    "summary": "第44期共 68 条。重点包括 Anthropic 发布 Claude Conjectures、Mistral 发布开放权重模型 Mistral 5 Nano 和 Flash 预览版、Meta 向开发者开放语音到语音模型 Muse Realtime Voice、谷歌 DeepMind 发布 EmbeddingGemma for Biomedicine 开放多模态嵌入模型，以及 Claude 桌面应用推出 quick write 测试版。视频板块收录 13 条 B 站视频和 2 条 YouTube 视频（均仅依据简介或章节）。",
+    "highlights": [
+      {
+        "n": "01",
+        "id": "item-r1",
+        "title": "Anthropic 发布 Claude Conjectures，公开数百条生物学候选发现，并提供最高 1 亿美元资助供科学家验证。"
+      },
+      {
+        "n": "02",
+        "id": "item-r2",
+        "title": "Mistral 发布与英伟达合作开发的开放权重模型 Mistral 5 Nano 和 Flash 预览版。"
+      },
+      {
+        "n": "03",
+        "id": "item-r3",
+        "title": "Meta 向开发者开放语音到语音模型 Muse Realtime Voice，为 Muse 提供语音能力。"
+      },
+      {
+        "n": "04",
+        "id": "item-r4",
+        "title": "谷歌 DeepMind 发布面向健康 AI 的开放多模态嵌入模型 EmbeddingGemma for Biomedicine。"
+      },
+      {
+        "n": "05",
+        "id": "item-t1",
+        "title": "Claude 桌面应用推出 quick write 测试版，按住快捷键说话即可在几乎任何应用中输入或让 Claude 起草。"
+      },
+      {
+        "n": "06",
+        "id": "item-t4",
+        "title": "Replit 收购开源 AI 编程智能体 Cline，Cline 最近一轮估值为 1.1 亿美元，团队共 17 人。"
+      },
+      {
+        "n": "07",
+        "id": "item-i1",
+        "title": "据路透社报道，Anthropic 正洽谈筹集约 170 亿美元，用于购买英伟达芯片。"
+      },
+      {
+        "n": "08",
+        "id": "item-c2",
+        "title": "美光 2027 财年第一财季营收 636.13 亿美元，同比增长 366%；美光还计划投资 250 亿美元在纽约州建设美国首个 HBM 先进封装基地。"
+      }
+    ]
+    },
+    {
     "id": "issue-43-2026-12-17",
     "date": "2026-12-17",
     "year": "2026",
