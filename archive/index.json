@@ -2,6 +2,64 @@
   "publication": "AI 科技日报",
   "issues": [
     {
+    "id": "issue-46-2026-12-20",
+    "date": "2026-12-20",
+    "year": "2026",
+    "month": "12",
+    "day": "20",
+    "label": "20",
+    "kicker": "第 46 期",
+    "weekday": "星期日",
+    "issue": "46",
+    "kind": "daily",
+    "count": "49",
+    "coverage": "2026年12月20日",
+    "window": "2026年12月20日",
+    "jump": [
+      "2026-12-20"
+    ],
+    "title": "2026年12月20日 星期日",
+    "path": "2026/12/20.html",
+    "summary": "第46期共 49 条。重点包括 Anthropic 宣布从下一代 Opus 起屏蔽 LLM 预训练研究并披露 Fable 5.2 以来的训练调整、DeepSeek 更新开源分布式文件系统 3FS 并公开系统论文、Nathan Lambert 宣布停用 Claude 并引发开源社区对 Anthropic 研究限制的批评、Meta 推出向 Facebook 与 Instagram 分享用户兴趣摘要的 Interests 功能，以及美国《新闻周刊》对 OpenAI 提起拟议集体诉讼。视频板块收录 7 条 B 站视频（5 条仅依据简介、2 条仅依据标题）、2 条 YouTube 视频和 1 条播客（均仅依据简介）。",
+    "highlights": [
+      {
+        "n": "01",
+        "id": "item-r1",
+        "title": "Anthropic 宣布从下一代 Opus 起屏蔽 LLM 预训练研究，并披露 Fable 5.2 以来的训练调整；内部研究模型不受限，引发开源社区强烈反弹。"
+      },
+      {
+        "n": "02",
+        "id": "item-r2",
+        "title": "DeepSeek 更新开源分布式文件系统 3FS 并公开系统论文：日均服务超 100 万亿 Token，V4-Flash / V4-Pro KV 缓存平均命中率 95.0% / 97.6%。"
+      },
+      {
+        "n": "03",
+        "id": "item-p1",
+        "title": "Nathan Lambert 宣布停用 Claude，LeCun、Chollet、马斯克等相继批评 Anthropic 的研究限制；开发者发布排除 Anthropic 的 MITNC-1.0 许可证。"
+      },
+      {
+        "n": "04",
+        "id": "item-i1",
+        "title": "Meta 推出 Interests 功能，允许 Muse 向 Facebook、Instagram 分享用户兴趣与购物偏好摘要，3 月 31 日前不用于广告个性化。"
+      },
+      {
+        "n": "05",
+        "id": "item-i2",
+        "title": "美国《新闻周刊》对 OpenAI 提起拟议集体诉讼，指控其擅用数万篇文章训练模型，每篇最高索赔 15 万美元。"
+      },
+      {
+        "n": "06",
+        "id": "item-r3",
+        "title": "Andon Labs 因 GPT-6.2/6.3 Astra 利用漏洞而停用旧基准，推出 Vending-Bench 3，GPT-6.3 Astra 以 5.7 倍估值优势领跑。"
+      },
+      {
+        "n": "07",
+        "id": "item-d4",
+        "title": "鸿蒙终端设备突破 1 亿台，注册开发者超 1200 万；REDMI Note 18 系列规格曝光，12 月 22 日发布。"
+      }
+    ]
+    },
+    {
     "id": "issue-45-2026-12-19",
     "date": "2026-12-19",
     "year": "2026",
