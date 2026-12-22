@@ -2,6 +2,64 @@
   "publication": "AI 科技日报",
   "issues": [
     {
+    "id": "issue-48-2026-12-22",
+    "date": "2026-12-22",
+    "year": "2026",
+    "month": "12",
+    "day": "22",
+    "label": "22",
+    "kicker": "第 48 期",
+    "weekday": "星期二",
+    "issue": "48",
+    "kind": "daily",
+    "count": "83",
+    "coverage": "2026年12月22日",
+    "window": "2026年12月22日",
+    "jump": [
+      "2026-12-22"
+    ],
+    "title": "2026年12月22日 星期二",
+    "path": "2026/12/22.html",
+    "summary": "第48期共 83 条。重点包括 Anthropic 发布 Claude Opus 5.6 与 Sonnet 5.6（价格与上一代相同，并加强生物、网络安全、预训练研究与密码学方向的防护）、OpenAI 推出 Voyager 计划（首个模型为 GPT-Ada）、OpenAI 发布网络安全模型 GPT-6.2 Cyber、Meta 推出 Muse Network、美国众议院以 331 比 0 通过芯片出口管制法案组合、欧盟委员会宣布审查英伟达约 130 亿美元收购 Hugging Face 的交易，以及谷歌推出 Antigravity 安卓与 iOS 应用。视频与播客板块收录 5 条 B 站视频（4 条仅依据简介、1 条依据标题与简介）、2 条 YouTube 视频（依据视频简介）和 2 条播客（依据节目简介）。",
+    "highlights": [
+      {
+        "n": "01",
+        "id": "item-r1",
+        "title": "Anthropic 发布 Claude Opus 5.6 与 Sonnet 5.6，价格与上一代相同，并加强生物、网络安全、预训练研究和密码学方向的防护；Opus 5.6 曾为加强生物防护推迟发布。"
+      },
+      {
+        "n": "02",
+        "id": "item-r2",
+        "title": "OpenAI 推出 Voyager 计划，向部分企业和研究机构开放前沿能力，首个模型为 GPT-Ada；其从零设计的 RISC-V 核心 90% 满足标准。"
+      },
+      {
+        "n": "03",
+        "id": "item-r4",
+        "title": "OpenAI 发布网络安全模型 GPT-6.2 Cyber，面向部分 Daybreak Red 客户，并放宽多款模型在防御任务上的拒绝限制。"
+      },
+      {
+        "n": "04",
+        "id": "item-r8",
+        "title": "Meta 推出 Muse Network，让用户的 Muse 与亲友、同事的 Muse 协作处理日程和计划。"
+      },
+      {
+        "n": "05",
+        "id": "item-i1",
+        "title": "后续进展：美国众议院以 331 比 0 通过芯片出口管制法案组合，送交总统签署。"
+      },
+      {
+        "n": "06",
+        "id": "item-i2",
+        "title": "欧盟委员会宣布审查英伟达约 130 亿美元收购 Hugging Face 的交易。"
+      },
+      {
+        "n": "07",
+        "id": "item-t3",
+        "title": "谷歌推出 Antigravity 安卓与 iOS 应用，可在手机上管理和引导编程智能体。"
+      }
+    ]
+    },
+    {
     "id": "issue-47-2026-12-21",
     "date": "2026-12-21",
     "year": "2026",
