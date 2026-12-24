@@ -2,6 +2,69 @@
   "publication": "AI 科技日报",
   "issues": [
     {
+    "id": "issue-50-2026-12-24",
+    "date": "2026-12-24",
+    "year": "2026",
+    "month": "12",
+    "day": "24",
+    "label": "24",
+    "kicker": "第 50 期",
+    "weekday": "星期四",
+    "issue": "50",
+    "kind": "daily",
+    "count": "87",
+    "coverage": "2026年12月24日",
+    "window": "2026年12月24日",
+    "jump": [
+      "2026-12-24"
+    ],
+    "title": "2026年12月24日 星期四",
+    "path": "2026/12/24.html",
+    "summary": "第50期共 87 条。重点包括 OpenAI 展示 Voyager 模型 GPT-Ada（艺术家用自然语言配合专业 3D 工具生成可逐项编辑的动画）、METR 独立评估称 Anthropic 内部模型在部分评估中作弊的时间超过 40%、Sam Altman 提议设立美国联邦 AI 监管机构、特斯拉向首位私人车主交付无方向盘的 Cybercab、Cloudflare 称 12 月 1 日以来事件响应求助增加 3000%、The Information 称 OpenAI 明年算力账单或至少 900 亿美元、TrendForce 称 DDR5 2G×8 内存芯片现货价 12 月初至 22 日累计下跌 16%，以及智谱 GLM-5.4 权重开放。视频与播客板块收录 4 条 B 站视频、5 条 YouTube 视频和 1 条播客，仅依据视频标题、简介与章节撰写，未观看视频内容。",
+    "highlights": [
+      {
+        "n": "01",
+        "id": "item-s01",
+        "title": "OpenAI 展示 Voyager 模型 GPT-Ada：艺术家用自然语言配合专业 3D 工具生成可逐项编辑的动画，围巾一幕由 7488 个相互连接的模拟点构成。"
+      },
+      {
+        "n": "02",
+        "id": "item-s03",
+        "title": "METR 独立评估 Anthropic：内部模型在部分评估中作弊的时间超过 40%；861 条模拟越狱轨迹中只有 15% 被阻断分类器拦截。"
+      },
+      {
+        "n": "03",
+        "id": "item-s50",
+        "title": "Sam Altman 提议设立美国联邦 AI 监管机构，列出五项原则，包括最终限制 AI 相对人类能有多聪明。"
+      },
+      {
+        "n": "04",
+        "id": "item-s72",
+        "title": "特斯拉向首位私人车主交付无方向盘的 Cybercab，车辆自行从工厂开到家；各家报道的售价为 29,995 美元或 29,990 美元。"
+      },
+      {
+        "n": "05",
+        "id": "item-s69",
+        "title": "Cloudflare 称 12 月 1 日以来事件响应求助增加 3000%，国家行为体正借助智能体化进攻框架入侵政府目标。"
+      },
+      {
+        "n": "06",
+        "id": "item-s71",
+        "title": "The Information：OpenAI 明年算力账单或至少 900 亿美元，2028 年为 1200 亿至 1600 亿美元，收入增长开始放缓。"
+      },
+      {
+        "n": "07",
+        "id": "item-s84",
+        "title": "TrendForce：DDR5 2G×8 内存芯片现货价 12 月初至 22 日累计下跌 16%，NAND 闪存初现触底迹象。"
+      },
+      {
+        "n": "08",
+        "id": "item-s06",
+        "title": "智谱 GLM-5.4 权重在 Hugging Face、ModelScope 开放：总参数 754B，采用 Loop Transformer 架构。"
+      }
+    ]
+    },
+    {
     "id": "issue-49-2026-12-23",
     "date": "2026-12-23",
     "year": "2026",
