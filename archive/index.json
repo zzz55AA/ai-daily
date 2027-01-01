@@ -2,6 +2,67 @@
   "publication": "AI 科技日报",
   "issues": [
     {
+    "id": "issue-58-2027-01-01",
+    "date": "2027-01-01",
+    "year": "2027",
+    "month": "01",
+    "day": "1",
+    "label": "1",
+    "kicker": "第 58 期",
+    "weekday": "星期五",
+    "issue": "58",
+    "kind": "daily",
+    "count": "55",
+    "coverage": "2027年1月1日",
+    "window": "2027年1月1日",
+    "jump": ["2027-01-01"],
+    "title": "2027年1月1日 星期五",
+    "path": "2027/01/01.html",
+    "summary": "第58期共 55 条。重点包括 SpaceX Super Intelligence 发布 Grok 5 beta（1.8 万亿参数循环模型，Artificial Analysis 智能指数 60），River AI 发布 2.66 万亿参数开源权重基座模型 River-1-Base，中国电信星辰开源 Xing4.1-Flash，ChatGPT Desktop 被曝在关闭训练与分析后仍上传本地代码变更、OpenAI 相关人员承认这是 6 月上线的缺陷，马斯克称 SpaceX 已有超过 120 万块英伟达 Blackwell GPU 投入运行，信通院报告 2026 年 11 月国内手机出货量 2090.3 万部、同比下降 30.7%，两名 Claude 订阅用户对 Anthropic 提起拟议集体诉讼、指控桌面端隐藏设备检测程序构成“设备指纹”，以及 Anthropic CEO 阿莫迪宣布 2027 年把安全放在首位。视频与播客板块中 1 条仅依据视频简介撰写，未读字幕、未做音频转写；1 条依据页面公开文字撰写，未做音频转写。",
+    "highlights": [
+      {
+        "n": "01",
+        "id": "item-s01",
+        "title": "SpaceX Super Intelligence 发布 Grok 5 beta：1.8 万亿参数循环模型，Artificial Analysis 智能指数 60，官方称在 SpaceX 与特斯拉真实工程基准上超过所有公开模型。"
+      },
+      {
+        "n": "02",
+        "id": "item-s02",
+        "title": "River AI 发布 2.66 万亿参数开源权重基座模型 River-1-Base：4 人团队约 60 天在 2304 张 GB300 上训完，稀疏度 50.4 倍，原生 100 万 token 上下文。"
+      },
+      {
+        "n": "03",
+        "id": "item-s03",
+        "title": "中国电信星辰开源 Xing4.1-Flash：8192 张昇腾 910C 训练 2850 亿参数 MoE，Artificial Analysis 智能指数 33，超过 DeepSeek V4.1 Flash-1017。"
+      },
+      {
+        "n": "04",
+        "id": "item-s16",
+        "title": "Mooth 博主实测称 ChatGPT Desktop 在关闭训练与分析后仍上传本地代码变更；OpenAI 相关人员承认这是 6 月上线的缺陷，称已关闭功能并正在删除误传数据。"
+      },
+      {
+        "n": "05",
+        "id": "item-s09",
+        "title": "马斯克称 SpaceX 已有超过 120 万块英伟达 Blackwell GPU 投入运行，其中 100 万块为 GB300；Epoch AI 排名中孟菲斯 Colossus 2 居首。"
+      },
+      {
+        "n": "06",
+        "id": "item-s12",
+        "title": "信通院报告：2026 年 11 月国内手机出货量 2090.3 万部，同比下降 30.7%，上市新机型 13 款，同比下降 58.1%。"
+      },
+      {
+        "n": "07",
+        "id": "item-s18",
+        "title": "两名 Claude 订阅用户在加州北区联邦地区法院对 Anthropic 提起拟议集体诉讼，指控桌面端隐藏设备检测程序构成“设备指纹”；Anthropic 尚未就诉讼本身公开回应。"
+      },
+      {
+        "n": "08",
+        "id": "item-s35",
+        "title": "Anthropic CEO 阿莫迪宣布 2027 年把安全放在首位，即使这意味着放缓 AI 模型研发进度，并称公司已把部分最优秀的模型能力研发人员调往安全部门。"
+      }
+    ]
+    },
+    {
     "id": "issue-57-2026-12-31",
     "date": "2026-12-31",
     "year": "2026",
